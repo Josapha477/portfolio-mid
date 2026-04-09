@@ -8,9 +8,9 @@ export const profile = {
   bio: "Self-taught developer from Haiti 🇭🇹, building since 2023. I specialize in full-stack web development with Django on the backend and React on the frontend. I went from struggling with syntax errors in the dark to shipping real products. I'm done working in the shadows — I'm here to solve your problems.",
   available: true,
   location: 'Haiti 🇭🇹',
-  email: 'midley@example.com',       // TODO: replace
-  github: 'https://github.com/',     // TODO: replace
-  linkedin: 'https://linkedin.com/', // TODO: replace
+  email: 'midleyjoseph45@gmail.com',       // TODO: replace
+  github: 'https://github.com/Josapha477/',     // TODO: replace
+  linkedin: 'https://www.linkedin.com/in/midley-joseph-7964393b9/', // TODO: replace
 }
 
 export const skills = [
@@ -28,8 +28,8 @@ export const projects = [
     title: 'Planner',
     description: 'A local-first project planning app. Organize your work into steps and tasks — no backend, no login, everything lives in your browser.',
     tags: ['React', 'Vite', 'Dexie.js', 'TailwindCSS'],
-    demo: 'https://planner-phi-livid.vercel.app',
-    github: null, // TODO: add GitHub link
+    demo: 'https://planner-tasks.vercel.app/',
+    github: 'https://github.com/Josapha477/project-planner.git', // TODO: add GitHub link
     featured: true,
   },
   {
